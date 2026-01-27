@@ -31,7 +31,7 @@ class PurchasingAdapter(
                 holder.itemView.context.getColor(android.R.color.holo_orange_dark)
             )
         } else {
-            holder.txtStatus.text = "Sincronizado"
+            holder.txtStatus.text = "Sincronizado Agora"
             holder.txtStatus.setTextColor(
                 holder.itemView.context.getColor(android.R.color.holo_green_dark)
             )

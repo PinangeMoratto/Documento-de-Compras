@@ -10,6 +10,7 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import com.example.documentocomprassap.update.UpdateChecker
 import kotlinx.coroutines.launch
 
 class MainActivity : AppCompatActivity() {
@@ -25,6 +26,10 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+
+        //Checa de existe nova atualização disponível
+        val updateChecker = UpdateChecker(this)
+        updateChecker.checkForUpdate()
 
         recyclerView = findViewById(R.id.recyclerPurchasing)
         recyclerView.layoutManager = LinearLayoutManager(this)
